@@ -36,7 +36,7 @@ export const staff = [
   { id: "tronn-goehring", firstName: "Tronn", lastName: "Goehring", photo: "/staff/tronn-goehring.webp" },
   { id: "ryan-biolsi", firstName: "Ryan", lastName: "Biolsi", photo: "/staff/ryan-biolsi.webp" },
   // Not on the church website; photo supplied by Tronn.
-  { id: "josh-harvey", firstName: "Josh", lastName: "Harvey", photo: "/staff/josh-harvey.webp" },
+  { id: "josh-harvey", firstName: "Josh", lastName: "Harvey", photo: "/staff/josh-harvey-2.webp" },
 
   // Example of someone who isn't on the church website (initials circle):
   // { id: "jane-doe", firstName: "Jane", lastName: "Doe", photo: null },
